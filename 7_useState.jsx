@@ -1,0 +1,1 @@
+// Uses the useState hook to manage local state in a functional component.

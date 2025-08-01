@@ -1,0 +1,1 @@
+// No JSX - browser extension for debugging React components.

@@ -1,0 +1,1 @@
+const deferredQuery = useDeferredValue(searchQuery);
